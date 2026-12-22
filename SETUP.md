@@ -76,9 +76,9 @@ JWT_SECRET=salma_portfolio_secret_key_2024
 JWT_EXPIRE=7d
 
 EMAIL_SERVICE=gmail
-EMAIL_USER=salma3962024@gmail.com
+EMAIL_USER=salmatabassum0802@gmail.com
 EMAIL_PASS=xxxx xxxx xxxx xxxx
-EMAIL_FROM=salma3962024@gmail.com
+EMAIL_FROM=salmatabassum0802@gmail.com
 
 CLIENT_URL=http://127.0.0.1:5500
 

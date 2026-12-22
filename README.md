@@ -288,7 +288,7 @@ MIT License - Free to use and modify
 **Salma Tabassum**
 - GitHub: [@Mahi-tech-c](https://github.com/Mahi-tech-c)
 - LinkedIn: [Salma Tabassum](https://www.linkedin.com/in/salma-tabassum-31b165320)
-- Email: salma3962024@gmail.com
+- Email: salmatabassum0802@gmail.com
 
 ## 🙏 Acknowledgments
 

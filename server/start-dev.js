@@ -37,7 +37,7 @@ async function seedDatabase() {
         name: 'Salma Tabassum',
         title: 'Computer Science Engineering Student',
         bio: 'I am a dedicated Computer Science and Networks student at Kakatiya Institute of Technology & Science with a strong foundation in programming and web development. Passionate about building innovative solutions and constantly learning new technologies.',
-        email: 'salma3962024@gmail.com',
+        email: 'salmatabassum0802@gmail.com',
         phone: '+91 XXXXXXXXXX',
         location: 'Warangal, Telangana, India',
         birthday: 'June 15, 2005',
