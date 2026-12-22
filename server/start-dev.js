@@ -44,7 +44,7 @@ async function seedDatabase() {
         profileImage: 'https://ui-avatars.com/api/?name=Salma+Tabassum&size=400&background=6366f1&color=fff&bold=true',
         socialLinks: {
             github: 'https://github.com/Mahi-tech-c',
-            linkedin: 'https://www.linkedin.com/in/salma-tabassum-31b165320'
+            linkedin: 'https://www.linkedin.com/in/salma-tabassum-398143458'
         },
         education: [
             {
